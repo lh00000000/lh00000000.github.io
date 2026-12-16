@@ -47,10 +47,16 @@ function localRefs(html) {
   return [...refs];
 }
 
+// For protected Vercel previews: CHECK_SITE_COOKIE="_vercel_jwt=..." (get it by
+// opening a share link, e.g. curl -sI "<preview>/?_vercel_share=..." | grep set-cookie).
+// Sent only to <base-url>, never to the baseline.
+const COOKIE = process.env.CHECK_SITE_COOKIE;
+
 async function get(url, redirect = "follow") {
+  const headers = COOKIE && url.startsWith(base + "/") ? { cookie: COOKIE } : {};
   for (let attempt = 0; attempt < 3; attempt++) {
     try {
-      const res = await fetch(url, { redirect, signal: AbortSignal.timeout(20000) });
+      const res = await fetch(url, { redirect, headers, signal: AbortSignal.timeout(20000) });
       const body = redirect === "follow" && /html/.test(res.headers.get("content-type") || "")
         ? await res.text()
         : (await res.arrayBuffer(), "");
