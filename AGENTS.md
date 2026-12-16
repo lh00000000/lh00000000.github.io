@@ -27,3 +27,11 @@ There is no root-level lint, test, or build. These exist per-post in `dev/` subd
 ### CDN dependencies
 
 The homepage and blog load libraries from CDNs (D3.js, lodash, jQuery, Howler.js). Internet access is required.
+
+### Deploying (Vercel)
+
+The site is deployed to Vercel as one static project from the repo root: no build step (`vercel.json`), with `trailingSlash: true` so `/<post>` redirects to `/<post>/` and relative asset paths keep working. `.vercelignore` hides `dev/` folders and repo tooling.
+
+- Posts with a dev setup commit their built output; run the post's `build00000000.sh` locally and commit the result. Nothing builds on Vercel.
+- A post gets its own Vercel project only if its committed sources and assets would exceed ~25 MB or it needs a server. Then: Root Directory `<post>/dev`, base path `/<post>` (`basePath` in Next.js, `base` in Vite), a rewrite `/<post>/:path*` to that project in `vercel.json`, and an Ignored Build Step `git diff HEAD^ HEAD --quiet -- .`.
+- Check a deployment with `node scripts/check-site.mjs <url> [baseline-url]`: it checks every post's redirect, page and local assets, and with a baseline separates new breakage from what was already broken.

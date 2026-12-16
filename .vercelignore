@@ -1,0 +1,26 @@
+# Served as a static site from the repo root (see vercel.json).
+# Hide tooling and dev sources; everything else is served as is.
+
+# Per-post dev setups (sources, node_modules, dev/dist)
+**/dev/
+
+**/node_modules
+**/build00000000.sh
+**/build-blog-static-archived.js
+**/.build-config
+**/index.html.backup
+**/.DS_Store
+
+# Repo tooling and internal docs at the root
+/scripts
+/blog_status.py
+/AGENTS.md
+/BUILD_SYSTEM.md
+/TODO_BLOGS.md
+/package.json
+/package-lock.json
+
+# hannadeck editing tools
+/2022-11-12-hannadeck/_pgbackup
+/2022-11-12-hannadeck/edit-server.ts
+/2022-11-12-hannadeck/pinegrow.json

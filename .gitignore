@@ -18,3 +18,6 @@ node_modules
 2022-11-12-hannadeck/**/*.pxd
 2022-11-12-hannadeck/**/*.jpeg
 2022-11-12-hannadeck/**/*.f3d
+
+# output of scripts/check-site.mjs
+check-site-report.json
