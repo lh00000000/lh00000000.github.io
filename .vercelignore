@@ -11,6 +11,10 @@
 **/index.html.backup
 **/.DS_Store
 
+# Vercel would turn api/*.js into serverless functions; this one is only a
+# commented-out example and nothing uses it. (The .json next to it stays.)
+/api/*.js
+
 # Repo tooling and internal docs at the root
 /scripts
 /blog_status.py
