@@ -8,6 +8,13 @@ body {
   justify-content: center;
 }
 
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 24px;
+  width: 100%;
+}
+
 #iframeholder {
   max-width: 100%;
   width: 400px;
@@ -68,4 +75,32 @@ h1 {
 .colwidth {
   max-width: 100%;
   width: 480px;
+}
+
+/* mobile: keep padding inside the container's width */
+.container {
+  box-sizing: border-box;
+}
+
+/* mobile: audio.js hardcodes a 460px player with a 280px scrubber.
+   make it fluid up to that width; the scrubber takes the leftover space. */
+#player .audiojs {
+  width: 100%;
+  max-width: 460px;
+  display: flex;
+  align-items: flex-start;
+}
+#player .audiojs .play-pause,
+#player .audiojs .time {
+  flex: none;
+}
+#player .audiojs .scrubber {
+  flex: 1;
+  width: auto;
+  min-width: 0;
+}
+#player .audiojs .error-message {
+  flex: 1;
+  width: auto;
+  min-width: 0;
 }

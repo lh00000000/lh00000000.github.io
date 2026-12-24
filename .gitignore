@@ -6,3 +6,18 @@
 target
 /template/app.js
 node_modules
+
+# Shipwrecked media is hosted on S3
+/2026-11-08-shipwrecked/uhaulraft-blog/
+
+# hannadeck assets
+2022-11-12-hannadeck/**/*.svg
+2022-11-12-hannadeck/**/*.vectornator
+2022-11-12-hannadeck/**/*.heic
+2022-11-12-hannadeck/**/*.HEIC
+2022-11-12-hannadeck/**/*.pxd
+2022-11-12-hannadeck/**/*.jpeg
+2022-11-12-hannadeck/**/*.f3d
+
+# output of scripts/check-site.mjs
+check-site-report.json

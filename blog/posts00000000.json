@@ -1,5 +1,62 @@
 [
   {
+<<<<<<< HEAD:blog/dist/api/posts00000000.json
+=======
+    "href": "/2026-11-08-shipwrecked",
+    "tags": [
+      "#event",
+      "#music",
+      "#fab"
+    ]
+  },
+  {
+    "href": "/2026-10-12-tohumlar",
+    "tags": [
+      "#music"
+    ]
+  },
+  {
+    "href": "/2026-04-05-lotarchive",
+    "tags": [
+      "#personal"
+    ]
+  },
+  {
+    "href": "/2026-03-25-haofest",
+    "tags": [
+      "#personal"
+    ]
+  },
+  {
+    "href": "/2026-03-15-rub-finder",
+    "tags": [
+      "#storage",
+      "#exp"
+    ]
+  },
+  {
+    "href": "/2026-03-04-fab-checkpoint",
+    "tags": [
+      "#fab"
+    ]
+  },
+  {
+    "href": "/2026-03-03-aergrind2",
+    "tags": [
+      "#fab",
+      "#coffee"
+    ]
+  },
+  {
+    "href": "/2026-03-02-harp-kehillat-harlem",
+    "tags": [
+      "#harp",
+      "#event",
+      "#performance"
+    ]
+  },
+  {
+>>>>>>> master:blog/posts00000000.json
     "href": "/2026-03-01-mailsign",
     "tags": [
       "#fab"
@@ -20,6 +77,10 @@
       "#personal"
     ]
   },
+<<<<<<< HEAD:blog/dist/api/posts00000000.json
+=======
+  
+>>>>>>> master:blog/posts00000000.json
   {
     "href": "/2025-07-28-vitetest",
     "tags": [
@@ -35,6 +96,13 @@
     ]
   },
   {
+    "href": "/2023-10-03-hbic",
+    "tags": [
+      "#fab",
+      "#cnc"
+    ]
+  },
+  {
     "href": "/2023-08-17-bday32-luming",
     "tags": [
       "#event",
@@ -45,6 +113,13 @@
     "href": "/2023-06-02-codesnack-test",
     "tags": [
       "#js"
+    ]
+  },
+  {
+    "href": "/2022-11-12-hannadeck",
+    "tags": [
+      "#fab",
+      "#personal"
     ]
   },
   {
@@ -326,9 +401,22 @@
     ]
   },
   {
+    "href": "/2020-01-13-bday",
+    "tags": [
+      "#event",
+      "#personal"
+    ]
+  },
+  {
     "href": "/2020-01-13-liaonotes",
     "tags": [
       "#liao"
+    ]
+  },
+  {
+    "href": "/2019-12-30-bobbing",
+    "tags": [
+      "#personal"
     ]
   },
   {
@@ -339,10 +427,23 @@
     ]
   },
   {
+    "href": "/2019-12-18-codesocieties-sum2018",
+    "tags": [
+      "#event"
+    ]
+  },
+  {
     "href": "/2019-12-11-interviewing-datzromero",
     "tags": [
       "#writing",
       "#waste"
+    ]
+  },
+  {
+    "href": "/2019-12-06-minicity-diydiy",
+    "tags": [
+      "#itp",
+      "#event"
     ]
   },
   {
@@ -522,6 +623,12 @@
     ]
   },
   {
+    "href": "/2019-08-13-annualoffsite",
+    "tags": [
+      "#event",
+      "#personal"
+    ]
+  }, {
     "href": "/2019-06-19-squeezehit",
     "tags": [
       "#liao",
