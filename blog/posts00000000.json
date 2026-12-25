@@ -1,7 +1,11 @@
 [
   {
-<<<<<<< HEAD:blog/dist/api/posts00000000.json
-=======
+    "href": "/2026-12-25-straightsinglemanactivities",
+    "tags": [
+      "#personal"
+    ]
+  },
+  {
     "href": "/2026-11-08-shipwrecked",
     "tags": [
       "#event",
@@ -56,7 +60,6 @@
     ]
   },
   {
->>>>>>> master:blog/posts00000000.json
     "href": "/2026-03-01-mailsign",
     "tags": [
       "#fab"
@@ -77,10 +80,6 @@
       "#personal"
     ]
   },
-<<<<<<< HEAD:blog/dist/api/posts00000000.json
-=======
-  
->>>>>>> master:blog/posts00000000.json
   {
     "href": "/2025-07-28-vitetest",
     "tags": [
@@ -628,7 +627,8 @@
       "#event",
       "#personal"
     ]
-  }, {
+  },
+  {
     "href": "/2019-06-19-squeezehit",
     "tags": [
       "#liao",
